@@ -1,0 +1,273 @@
+/* =============media quary========== */
+@media screen and (max-width: 768px) {
+  .sm__none {
+
+    display: none;
+  }
+  .pro-container {
+    display: block;
+  }
+  .pro-container {
+    /* display: flex; */
+    flex-wrap: wrap !important;
+  }
+  .pro-image {
+    width: 500px;
+    height: 65px;
+  }
+  .header-name a img{
+
+    width: 30%;
+  }
+}
+/* ===========regular phone================ */
+@media screen and (max-width: 1000px) {
+  header nav ul {
+    flex-direction: column;
+  }
+
+  nav {
+    display: none;
+  }
+  nav ul li {
+    display: block;
+    width: max-content;
+    border-radius: 15px;
+    /* margin: 4px; */
+    border: 0.5px solid #1f1b09;
+  }
+
+  header .menu {
+    display: block !important;
+  }
+  .home__container {
+    margin: auto;
+  }
+
+  .testimonial__header {
+    padding-left: 0px;
+  }
+  .header-name a img{
+
+    width: 30%;
+  }
+}
+/* ===========medium(tablets)================= */
+@media (min-width: 768px) {
+  .md__none {
+    display: none;
+  }
+  .home__data {
+    margin-left: 30%;
+    margin-right: 10%;
+  }
+  /* .fa-bars {
+    display: none;
+  }
+  .fa-x {
+    display: none !important;
+  } */
+  .home__img img {
+    height: 40vh;
+  }
+  .header-wrapper {
+    display: flex;
+    max-width: 100%;
+    justify-content: space-between;
+    /* padding-left: 90px; */
+    padding-bottom: 150px;
+    padding-top: 30px;
+    font-size: 17px;
+    font-weight: 450;
+  }
+  .header-list ul {
+    display: flex;
+    list-style: none;
+  }
+  .header-list ul li a {
+    text-decoration: none;
+    /* padding: 20px; */
+    color: #fff;
+  }
+  .header-name a {
+    text-decoration: none;
+    color: gold;
+  }
+  .header-list ul li a:hover {
+    color: goldenrod;
+  }
+  
+  .home__container {
+    display: flex;
+    direction: rtl;
+    justify-content: space-evenly;
+    /* margin: auto; */
+    margin-bottom: 60px;
+    padding-right: 10%;
+  }
+  .home__data {
+    margin-left: 8%;
+    width: 100%;
+    direction: ltr;
+  }
+  .home__img img {
+    margin-right: 10%;
+  }
+  .home__title {
+    margin-bottom: 20px;
+  }
+
+  .about__container {
+    display: flex;
+    justify-content: space-evenly;
+  }
+  .skill__container {
+    display: flex;
+  }
+  .service__container {
+    display: flex;
+  }
+
+  .skills__list {
+    padding-left: 900px;
+  }
+
+  .skills__titles {
+    width: 50%;
+  }
+  .skills__bar {
+    width: 50%;
+  }
+  .project__icon {
+    margin-top: 50px;
+  }
+  .project__flex {
+    display: block;
+    display: flex;
+  }
+  .Project-2 {
+    display: inline-block;
+    display: block;
+  }
+  .pro-container {
+    display: flex;
+    flex-wrap: nowrap;
+  }
+  .pro-image {
+    width: 65px;
+  }
+  .testimonial__header {
+    padding-left: 50px;
+  }
+  .contact__information {
+    margin-left: 40px;
+  }
+  .contact__form {
+    display: flex;
+    justify-content: center;
+  }
+  input {
+    margin: 45px;
+    border-radius: 5px;
+  }
+  textarea {
+    border-radius: 5px;
+  }
+  .input {
+    margin-left: 25px;
+    width: 80%;
+  }
+  .footer__container {
+    display: flex;
+    justify-content: space-evenly;
+  }
+  .footer__subtitle {
+    padding-top: 20px;
+    font-size: 20px;
+  }
+  .footer__title {
+    padding-top: 20px;
+  }
+  .footer__links {
+    padding-top: 20px;
+    line-height: 2.5;
+  }
+  
+}
+
+  @media (min-width: 899px) {
+    .header-name a img{
+      width: 35% !important;
+    }
+}
+/* ===========laptop============== */
+@media (min-width: 1000px) {
+  .fa-bars {
+    display: none;
+  }
+  .fa-x {
+    display: none !important;
+  }
+  .about__info {
+    justify-content: space-between !important;
+  }
+  .project__icon {
+    margin-top: 70px;
+  }
+  .header-name a img{
+
+    width: 45% !important;
+  }
+
+}
+
+/* =============monitor========= */
+@media (min-width: 1200px) {
+  /* .header-list {
+    display: block;
+  } */
+  .home__container {
+    padding-right: 15%;
+  }
+  .home__img img {
+    height: 40vh;
+  }
+  .home__data {
+    margin-left: 25%;
+  }
+  .home__img img {
+    margin-right: 50%;
+  }
+  .home__title {
+    margin-bottom: 20px;
+  }
+  .about__data {
+    margin-right: 5%;
+  }
+
+  .about__img {
+    margin-left: 25%;
+  }
+  .header-wrapper {
+    justify-content: space-evenly;
+  }
+  .header-list {
+    padding-left: 20%;
+  }
+  .header-name {
+    /* padding-left: 150px; */
+  }
+  .testimonial__header {
+    padding-left: 200px;
+  }
+  .Project__title {
+    margin-top: 40px;
+  }
+  .project__icon {
+    margin-top: 70px;
+  }
+  .header-name a img{
+
+    width: 100% !important;
+  }
+}
